@@ -19,7 +19,7 @@ These platforms are supported in Rex v0.1
 All these platforms will be supported for Rex 1.0
 | Platform | Platform Code | Notes |
 |---|---|---|
-| Sega Master System | ``SMS`` |
+| Sega Master System | ``sms`` |
 | Sega Genesis | ``gen`` | |
 | Sega Saturn | ``sat`` | |
 | Sega Dreamcast | ``dc``| |
